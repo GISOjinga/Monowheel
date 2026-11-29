@@ -1,4 +1,4 @@
--- Discord: justjinga | Roblox: GIS_jinga
+-- Discord Username: justjinga | Discord Displayname: GIS_jinga | Roblox: GIS_jinga
 --!strict
 
 --[[
@@ -7,10 +7,10 @@
 	for the ride and restores their settings when the session ends.
 ]]
 
-local Players = game:GetService("Players")
-local RunService = game:GetService("RunService")
-local UserInputService = game:GetService("UserInputService")
-local Workspace = game:GetService("Workspace")
+local Players = game:GetService('Players');
+local RunService = game:GetService('RunService');
+local UserInputService = game:GetService('UserInputService');
+local Workspace = game:GetService('Workspace');
 
 local DEFAULT_SPEED = 50
 local BOOST_MULTIPLIER = 1.5
